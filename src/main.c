@@ -16,6 +16,7 @@ int main() {
 
     printf("=== Calculatrice basique ===\n\n");
     printf("Nouveau test\n");
+    printf("Amelioration de la division\n");
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
 
     // Test des operations
