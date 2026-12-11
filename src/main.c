@@ -15,6 +15,7 @@ int main() {
     int x = 10, y = 5;
 
     printf("=== Calculatrice basique ===\n\n");
+    printf("Nouveau test\n");
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
 
     // Test des operations
